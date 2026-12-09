@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="VERT"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>VERT • Tryout training</title><style>
+:root{color-scheme:dark;--bg:#0d1421;--panel:#172232;--line:#2b3a4d;--text:#f3f6fb;--muted:#a7b5c8;--accent:#a8e3e5;--sub:#182f3b;--warn:#f0cba1;--r:18px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button:disabled{opacity:.5;cursor:default}main{max-width:720px;margin:auto;padding:calc(18px + env(safe-area-inset-top)) 18px 115px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}.mark{display:flex;gap:10px;align-items:center}.logo{width:42px;height:42px;border-radius:13px;background:var(--accent);color:#101827;display:grid;place-items:center;font-size:24px;font-weight:900}.brand{font-size:20px;font-weight:850;letter-spacing:.13em}.tag,.kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:650}.kicker{color:var(--accent)}h1{font-size:34px;line-height:1.12;letter-spacing:-.045em;margin:8px 0}h2{font-size:19px;line-height:1.3;margin:0 0 12px;letter-spacing:-.015em}h3{font-size:17px;line-height:1.4;margin:0}p{margin:6px 0 12px}.small,small{font-size:13px;color:var(--muted)}.hero{padding:20px;background:linear-gradient(140deg,#1b3445,#172232 70%);border:1px solid #335064;border-radius:22px;margin-bottom:16px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.grow{flex:1;min-width:0}.panel,.exercise{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:17px;margin:12px 0}.muted{color:var(--muted)}.btn{border:1px solid var(--line);background:#223247;border-radius:12px;padding:11px 14px;min-height:44px;font-weight:650;font-size:14px}.primary{background:var(--accent);color:#10222d;border-color:var(--accent)}.full{width:100%}.ghost{background:transparent}.selectday,.weekbtn{border:1px solid var(--line);background:var(--panel);border-radius:13px;min-height:45px;padding:7px;flex:1;min-width:0}.selectday{font-size:12px;line-height:1.45;display:flex;flex-direction:column;align-items:center;gap:4px}.selected{border-color:var(--accent)!important;background:#244452!important;color:#e9ffff}.weekstrip{display:flex;gap:6px;margin:12px 0 15px}.daymark{width:7px;height:7px;border-radius:50%;background:#526479}.daymark.work{background:#a8e3e5}.daymark.practice{background:#e1b28c}.nav{position:fixed;bottom:0;left:0;right:0;background:#111b2aee;backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:7px;z-index:10}.nav button{flex:1;max-width:175px;border:0;background:transparent;color:var(--muted);min-height:50px;border-radius:12px;font-size:12px;font-weight:650;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.nav button.on{background:#203747;color:var(--accent)}.nav svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:12px;color:var(--muted)}.notice{border-left:3px solid var(--warn);background:#262a33;padding:12px 14px;border-radius:0 12px 12px 0;color:#f4d8bb;font-size:14px;margin:10px 0}.exercise .detail{font-size:13px;color:var(--muted);margin:8px 0 12px}.sets{display:grid;gap:7px}.setrow{display:grid;grid-template-columns:44px minmax(70px,1fr) minmax(74px,1fr) 44px;gap:7px;align-items:center}.setrow.simple{grid-template-columns:44px 1fr 44px}.sethead{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.setnum{font-size:13px;color:var(--muted)}input,select{min-width:0;width:100%;background:#0e1929;border:1px solid #35455a;border-radius:10px;padding:10px;min-height:44px;font-size:16px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent)}.check{width:44px;height:44px;border:1px solid #4b5c71;border-radius:11px;background:#0e1929;font-size:21px}.check.done{background:var(--accent);color:#152c36;border-color:var(--accent)}.subhead{margin:23px 0 9px;color:var(--muted);font-weight:700;font-size:12px;letter-spacing:.11em;text-transform:uppercase}.timer{position:fixed;bottom:calc(82px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(94%,680px);z-index:20;padding:13px;border-radius:16px;background:#263e50;border:1px solid #67969e;box-shadow:0 8px 35px #0008}.timer[hidden]{display:none}.digits{font-variant-numeric:tabular-nums;font-size:25px;line-height:1.1;font-weight:800}.metric{font-size:29px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}.field{margin:9px 0}.progressline{height:5px;border-radius:999px;background:#364b5e;overflow:hidden;margin:15px 0 9px}.progressline i{display:block;height:100%;background:var(--accent)}.daylist{display:grid;gap:9px}.daycard{width:100%;display:flex;text-align:left;align-items:center;justify-content:space-between;gap:14px;padding:15px;border-radius:14px;background:var(--panel);border:1px solid var(--line);min-height:64px}.dayletter{width:42px;text-align:center;color:var(--accent);font-size:13px;flex-shrink:0}.dayletter strong{font-size:18px}.daycard .title{font-size:15px;font-weight:700;line-height:1.35}.historyrow{padding:11px 0;border-bottom:1px solid var(--line)}.historyrow:last-child{border:0}.tabcontent[hidden]{display:none}.links a{color:var(--accent)}.footer{font-size:12px;color:var(--muted);margin:18px 0}.chart{width:100%;height:auto;display:block}.status{font-size:12px;color:var(--muted);text-align:right}details summary{cursor:pointer;font-weight:650;min-height:32px}details p{margin:8px 0 2px}.tip{font-size:13px;color:var(--muted);margin:12px 0}.disabled-note{opacity:.8}.exercise.blocked{border-style:dashed}.split{display:flex;gap:8px;flex-wrap:wrap}.split .btn{flex:1}.danger{color:#ffd5c5}.skip{margin-top:10px}.stateline{font-size:13px;color:var(--accent)}@media(max-width:360px){main{padding-left:12px;padding-right:12px}h1{font-size:29px}.setrow{grid-template-columns:34px 1fr 1fr 44px}.setrow.simple{grid-template-columns:34px 1fr 44px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}  .nav{gap:3px;padding-left:5px;padding-right:5px}.nav button{font-size:10.5px;min-width:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.formtile{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:11px;min-height:134px}.formtile .small{font-size:11px}.formtile svg{display:block;width:100%;height:85px}.formtile strong{font-size:13px;line-height:1.25;display:block}.figures{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.figure{border:1px solid var(--line);background:#101b2a;border-radius:13px;overflow:hidden;padding:7px}.figure svg{display:block;width:100%;height:auto}.figure figcaption{font-size:11px;color:var(--muted);text-align:center}.figure{margin:0}.step{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}.step:last-child{border:0}.stepnum{background:#254651;border:1px solid #43747b;color:#c9f3ef;border-radius:10px;display:grid;place-items:center;width:30px;height:30px;flex:none;font-weight:750}.steptext{font-size:14px;padding-top:2px}.ref{display:flex;align-items:center;gap:12px;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;color:var(--text)}.ref .play{font-size:20px;color:var(--accent)}.ref strong{font-size:14px}.ref small{display:block}.guidefilter{margin:0 0 12px}.scanview{width:100%;max-height:460px;object-fit:contain;background:#080e17;border-radius:12px;display:block}.scanview[hidden]{display:none}.scancontrols{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.scancontrols .btn{font-size:12px;padding:9px}.metricbox{border:1px solid var(--line);background:#102030;border-radius:12px;padding:12px}.readout{white-space:normal}.readout strong{color:var(--accent)}.scanpreview{position:relative;margin:10px 0}.scanpreview canvas{cursor:crosshair;touch-action:manipulation;width:100%;height:auto;max-height:none;object-fit:fill}.sectiontitle{font-size:12px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;font-weight:750}.formnotes{font-size:14px;color:var(--muted)}.highlightline{color:var(--accent);font-weight:700}.helper{color:var(--muted);font-size:12px} .toplink{margin-bottom:9px} .skilltag{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)} .ref:focus-visible{outline:3px solid var(--accent)}</style></head>
+<body><main><header><div class="mark"><div class="logo" aria-hidden="true">↗</div><div><div class="brand">VERT</div><div class="tag">Volleyball • Tryout prep</div></div></div><div id="storage" class="status">On-device log</div></header><div id="view"></div></main><div class="timer" id="timer" hidden role="region" aria-label="Rest timer"><div class="row"><div class="grow"><div class="small" id="timerLabel">Rest between sets</div><div class="digits" id="timerTime">0:00</div></div><button class="btn" id="timerPlus">+30s</button><button class="btn" id="timerClose">Close</button></div><div class="small">Rest longer if needed. No rush to start another set.</div></div><nav class="nav" aria-label="Main navigation" id="nav"></nav>
+<script>
+'use strict';
+const KEY='vert-volleyball-v1';
+const DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const TITLE=['Lower strength + vertical power','Rest / work day','Upper-body athletic strength','Speed + approach power','Recovery / light skills','Volleyball practice or match','Rest / work day'];
+const DESC=['Explosive movement first, then strength.','Recovery is part of training.','Shoulder control and upper-body strength.','Sharp approach technique, acceleration and strength.','Easy movement and ball control only if you feel like it.','Your normal volleyball workload counts.','A genuine day off.'];
+const PHASES=['Foundation','Foundation','Build','Build','Build','Volleyball transfer','Volleyball transfer','Tryout taper','Consolidation','Reassess'];
+// Exercise format: [id, label, sets, prescription, rest seconds, type, technique]
+const EX={
+ pogo:['pogo','Low pogo jumps',2,'6 reps',60,'jump','Small, relaxed ankle-driven hops. Land quietly and stop if uncomfortable.'],
+ cmj:['cmj','Countermovement jumps',3,'3 reps',120,'jump','Natural dip, coordinated arm swing and upward jump. Reset between reps; land softly with control.'],
+ broad:['broad','Standing broad jumps',2,'3 reps',90,'jump','Use a controlled forward jump onto a clear, non-slip surface. Stick each landing before resetting.'],
+ squat:['squat','Barbell back squat',3,'5–6 reps',180,'lift','Use a coach-approved technique and appropriate rack safeguards. Controlled descent; smooth ascent. Leave 2–4 reps in reserve.'],
+ rdl:['rdl','Romanian deadlift',2,'6–8 reps',150,'lift','Hinge at the hips, keep the weights close, and stop before losing a neutral, comfortable back position.'],
+ split:['split','Bulgarian split squat',2,'6 / leg',120,'lift','Use a stable support and comfortable range. Keep balance and knee control; one set includes both legs.'],
+ calf:['calf','Straight-knee machine calf raise',2,'8–10 reps',90,'lift','Controlled range; avoid bouncing or painful stretching.'],
+ pallof:['pallof','Pallof press',2,'8 / side',60,'lift','Resist rotation while breathing normally; count both sides as one set.'],
+ incline:['incline','Incline dumbbell press',3,'6–8 reps',120,'lift','Stable shoulders and a controlled range. Use a weight you can handle without grinding.'],
+ pull:['pull','Pull-ups or lat pulldown',3,'6–8 reps',120,'lift','Use assistance or the pulldown as needed to keep reps smooth.'],
+ row:['row','Chest-supported row',2,'8 reps',120,'lift','Keep chest supported; pull with control without jerking.'],
+ landmine:['landmine','Landmine press',2,'8 / arm',90,'lift','Smooth diagonal press; avoid forcing painful shoulder positions.'],
+ external:['external','Cable external rotation',2,'10 reps',60,'lift','Light resistance and controlled movement.'],
+ face:['face','Face pulls',2,'10 reps',60,'lift','Use a comfortable line of pull; no heavy swinging.'],
+ deadbug:['deadbug','Dead bugs',2,'8 / side',60,'body','Move slowly, breathe, and maintain comfortable trunk control.'],
+ approach:['approach','Volleyball approach jumps',3,'3 reps',120,'jump','Practice coach-guided approach footwork and arm swing. Use a clear court, reset and land under control.'],
+ block:['block','Volleyball block jumps',2,'3 reps',90,'jump','Practice a controlled block jump with stable feet and soft landing; do not crowd another player.'],
+ sprint:['sprint','Short progressive accelerations',4,'10–15 m',120,'speed','Coach-supervised, gradual submaximal acceleration on a clear non-slip lane. Full recovery. Stop for any knee pain; no all-out testing.'],
+ front:['front','Front squat or goblet squat',3,'6 reps',150,'lift','Choose the version your coach has taught. Controlled reps with 2–4 left in reserve.'],
+ hip:['hip','Hip thrust',2,'6–8 reps',120,'lift','Use a stable setup and comfortable hip extension; avoid overextending the back.'],
+ curl:['curl','Seated or lying hamstring curl',2,'8 reps',90,'lift','Control both directions through a comfortable range.'],
+ bentcalf:['bentcalf','Bent-knee machine calf raise',2,'8–10 reps',90,'lift','Use an appropriate machine, a comfortable range, and no bouncing.'],
+ copenhagen:['copenhagen','Short-lever Copenhagen plank',2,'15 sec / side',60,'body','Use a stable support and a short lever; stop for discomfort. Count both sides as one set.']
+};
+const PLAN={0:[['Jump technique',['pogo','cmj','broad']],['Strength',['squat','rdl','split','calf','pallof']]],2:[['Upper body',['incline','pull','row','landmine','external','face','deadbug']]],3:[['Jump technique',['pogo','approach','block']],['Acceleration',['sprint']],['Strength',['front','hip','curl','bentcalf','copenhagen']]]};
+function localDate(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function parseDay(x){let a=x.split('-').map(Number);return new Date(a[0],a[1]-1,a[2],12)}
+function monday(d){let x=new Date(d);x.setDate(x.getDate()-(x.getDay()+6)%7);return x}
+function defaultState(){return {version:1,start:localDate(monday(new Date())),impact:'cleared',tryout:'',logs:{},measurements:[{date:'',week:0,standing:20,approach:null,notes:'Reported starting standing vertical'}]}}
+let persistent=true,state=defaultState();try{let raw=localStorage.getItem(KEY);if(raw){let x=JSON.parse(raw);if(x.version===1&&x.logs&&Array.isArray(x.measurements)&&/^\d{4}-\d{2}-\d{2}$/.test(x.start))state=x}}catch(e){persistent=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));persistent=true}catch(e){persistent=false}document.getElementById('storage').textContent=persistent?'On-device log':'Temporary log • export to keep'}
+let tab='today',week=1,day=0,deadline=0,timerLabel='Rest between sets';
+function todaySelection(){let s=parseDay(state.start),t=parseDay(localDate()),diff=Math.round((t-s)/86400000);if(diff<0)return [1,0];if(diff>=70)return [10,6];return [Math.floor(diff/7)+1,diff%7]}
+[week,day]=todaySelection();
+const V=document.getElementById('view');const $=id=>document.getElementById(id);const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function selectedDate(w=week,d=day){let x=parseDay(state.start);x.setDate(x.getDate()+(w-1)*7+d);return x}
+function log(w=week,d=day,make=false){let k=w+'-'+d;if(make&&!state.logs[k])state.logs[k]={mode:'plan',sets:{},warm:false,outcome:'',notes:''};return state.logs[k]||{mode:'plan',sets:{},warm:false,outcome:'',notes:''}}
+function stageText(w){return w<=2?'Build a reliable technique base; increase the challenge gradually.':w===3?'Build gradually; keep some jump volume in reserve.':w===4?'Build power with crisp, rested repetitions.':w===8?'Reduce workload so you arrive fresh for tryouts.':w===10?'Optional continuation after the eight-week block; measure only when rested.':'Use the planned workload only if recovered; practice can replace extra impact work.'}
+function taperDays(w=week,d=day){return state.tryout?Math.round((parseDay(state.tryout)-selectedDate(w,d))/86400000):null}
+function prescription(id,w,d=day){let a=EX[id],n=a[2],reps=a[3];if(a[5]==='jump'){if(w<=2||w===8)n=id==='cmj'||id==='approach'?2:1;else if(w===3)n=id==='pogo'?1:2;else if(w===4)n=id==='cmj'||id==='approach'?2:a[2]}else if(a[5]==='speed'){n=w<=2||w===8?2:w===3||w===4?3:4;reps=w<=2||w===8?'10 m':a[3]}else if(w<=2)n=Math.min(n,2);else if(w===8)n=Math.max(1,n-1);let days=taperDays(w,d);if(days!==null&&days>=0&&days<=6)n=Math.min(n,1);return {n,reps}}
+function permitted(id,l,w=week,d=day){let type=EX[id][5],days=taperDays(w,d);return !(days!==null&&days>=0&&days<=2)&&l.mode!=='recovery'&&((type!=='jump'&&type!=='speed')||(state.impact==='cleared'&&l.mode!=='practice'))}
+function stats(w,d){let l=log(w,d),total=0,done=0;for(let [,ids] of (PLAN[d]||[]))for(let id of ids){if(!permitted(id,l,w,d))continue;let n=prescription(id,w,d).n;total+=n;for(let i=0;i<n;i++)if(l.sets[id]?.[i]?.done)done++}return {total,done}}
+function dateStr(d){return d.toLocaleDateString(undefined,{month:'short',day:'numeric'})}
+const icons={learn:'<path d="M3 5h8v14H3zM13 5h8v14h-8zM7 9h1M16 9h2M7 13h1M16 13h2"/>',scan:'<path d="M4 8V4h4m8 0h4v4M20 16v4h-4M8 20H4v-4M12 8a2 2 0 1 0 0 4 2 2 0 1 0 0-4m-4 8 4-3 4 3"/>',today:'<path d="M4 12h4l3-7 3 14 3-7h3"/>',plan:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/>',progress:'<path d="M4 20V4M4 20h16M8 15l4-5 4 2 4-7"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>'};
+function nav(){let ns=[['today','Session'],['plan','Plan'],['learn','Form'],['scan','Scan'],['progress','Log'],['settings','Setup']];$('nav').innerHTML=ns.map(([k,name])=>`<button class="${tab===k?'on':''}" data-tab="${k}" aria-current="${tab===k?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg>${name}</button>`).join('')}
+function weekControls(){return `<div class="row"><button class="btn ghost" data-action="week" data-n="-1" ${week===1?'disabled':''} aria-label="Previous week">‹</button><div style="text-align:center"><strong>Week ${week} / 10</strong><div class="small">${PHASES[week-1]} · ${dateStr(selectedDate(week,0))}–${dateStr(selectedDate(week,6))}</div></div><button class="btn ghost" data-action="week" data-n="1" ${week===10?'disabled':''} aria-label="Next week">›</button></div>`}
+function daysStrip(){return '<div class="weekstrip">'+DAYS.map((d,i)=>`<button class="selectday ${day===i?'selected':''}" data-day="${i}" aria-label="${d}" aria-pressed="${day===i}"><span>${d.slice(0,3)}</span><strong>${selectedDate(week,i).getDate()}</strong><i class="daymark ${PLAN[i]?'work':i===5?'practice':''}"></i></button>`).join('')+'</div>'}
+function impactNote(){return state.impact==='cleared'?'<div class="small">Train with speed and control when fresh. If practice was intense or symptoms return, reduce or skip impact work.</div>':`<div class="notice">${state.impact==='pain'?'Symptoms reported. Jump and sprint drills are paused.':'Jump and acceleration drills are paused while you report symptoms or are unsure about readiness. If knee pain returns, ask an athletic trainer or sports clinician before resuming impact work.'} <button class="btn ghost full" data-tab="settings" style="margin-top:9px">Review readiness</button></div>`}
+// The prescription tuple keeps rest, type and coaching notes in positions 4, 5 and 6.
+function exerciseCard(id,l){let a=EX[id],pr=prescription(id,week),ok=permitted(id,l),body=a[5]!=='lift';let existing=l.sets[id]||{};let html='';for(let i=0;i<pr.n;i++){let r=existing[i]||{};html+=`<div class="setrow ${body?'simple':''}"><span class="setnum">${i+1}</span>${body?`<span class="small">${E(pr.reps)}</span>`:`<input type="number" inputmode="decimal" min="0" step="any" placeholder="lb" aria-label="${E(a[1])} set ${i+1} weight" data-log="weight" data-id="${id}" data-set="${i}" value="${E(r.weight||'')}"><input type="number" inputmode="numeric" min="0" max="99" placeholder="Reps" aria-label="${E(a[1])} set ${i+1} reps" data-log="reps" data-id="${id}" data-set="${i}" value="${E(r.reps||'')}">`}<button class="check ${r.done?'done':''}" data-check="${id}" data-set="${i}" aria-label="${r.done?'Unmark':'Mark'} ${E(a[1])} set ${i+1}" aria-pressed="${!!r.done}">${r.done?'✓':'○'}</button></div>`}let rest=a[4],restLabel=Math.floor(rest/60)?Math.floor(rest/60)+'m'+(rest%60?' '+rest%60+'s':''):rest+'s';return `<article class="exercise ${ok?'':'blocked'}"><div class="row"><div class="grow"><h3>${E(a[1])}</h3><div class="small">${pr.n} × ${E(pr.reps)} · Rest ${restLabel}</div></div><span class="chip">${a[5]==='lift'?'Strength':a[5]==='jump'?'Jump':a[5]==='speed'?'Speed':'Core'}</span></div><p class="detail">${E(a[6])}</p><button class="btn ghost full" data-guide="${id}" style="margin-bottom:12px">Form guide · technique & video ↗</button>${ok?`<div class="sets">${body?'':`<div class="setrow sethead"><span>Set</span><span>Weight</span><span>Reps</span><span>Done</span></div>`}${html}</div><button class="btn ghost full" data-timer="${rest}" data-label="${E(a[1])}" style="margin-top:10px">Rest timer · ${restLabel}</button>`:`<div class="small disabled-note">Not scheduled for your current readiness / practice adjustment.</div>`}</article>`}
+function session(){let l=log(),s=stats(week,day),has=!!PLAN[day],pct=s.total?Math.round(s.done/s.total*100):0;let today=localDate()===localDate(selectedDate());let td=taperDays();let out=`${weekControls()}${daysStrip()}<section class="hero"><div class="kicker">${today?'Today':DAYS[day]} · ${dateStr(selectedDate())}</div><h1>${TITLE[day]}</h1><p class="muted">${DESC[day]}</p><div class="small">${stageText(week)}</div>${has&&s.total?`<div class="progressline" aria-label="Sets logged"><i style="width:${pct}%"></i></div><div class="small">${s.done} / ${s.total} planned sets logged · optional, not a target to force</div>`:''}${l.outcome?`<div class="stateline" style="margin-top:10px">Session saved: ${E(l.outcome)}</div>`:''}</section>`;
+if(td!==null&&td>=0&&td<=6)out+=`<div class="notice">${td===0?'Tryout day — follow your team warm-up and coach’s plan. No extra workout today.':td<=2?'Tryouts are close. Skip supplemental training today and arrive rested.':'Tryout taper: one set per exercise at most, using familiar movements and easy-to-moderate loads. Skip if practice is demanding.'}</div>`;if(has){out+=`<div class="panel"><h2>Adjust to your day</h2><label class="small" for="mode">Current workload</label><select id="mode"><option value="plan" ${l.mode==='plan'?'selected':''}>Planned session, if recovered</option><option value="practice" ${l.mode==='practice'?'selected':''}>Hard practice replaces extra jumps / sprints</option><option value="recovery" ${l.mode==='recovery'?'selected':''}>Recovery only</option></select><p class="small" style="margin-top:9px">Choose recovery only after unusually demanding practice. If you are tired, reduce or skip the remaining lifts. Never make up missed sets.</p>${day!==2?impactNote():''}</div>`;if(l.mode==='recovery')out+=`<div class="panel"><h2>Recovery is training too</h2><p>Take the day off, or choose comfortable easy movement. No sets need to be completed.</p></div>`;else {out+=`<div class="panel"><h2>Warm up · 8–12 min</h2><p class="small">Easy movement, comfortable ankle and hip mobility, dynamic leg swings, bodyweight squats and controlled lunges. Rehearse jumping only when pain-free and recovered. Stop for pain.</p><label class="row"><span>Warm-up completed (optional log)</span><input type="checkbox" id="warm" ${l.warm?'checked':''}></label></div>`;for(let [group,ids] of PLAN[day])out+=`<div class="subhead">${E(group)}</div>`+ids.map(id=>exerciseCard(id,l)).join('');out+=`<div class="panel"><h2>After the session</h2><p class="small">Leave 2–4 reps in reserve on lifting sets. Use a qualified coach, appropriate equipment and rest as long as needed. No training to failure or extra jumps to catch up.</p></div>`}}
+else if(day===5)out+=`<div class="panel"><h2>Practice counts</h2><p>Normal volleyball practice or match is the day's activity. If there is no practice, optional easy ball-control or serving technique is enough. No required extra jumping or lifting.</p>${impactNote()}</div>`;else out+=`<div class="panel"><h2>${day===4?'Optional easy skills':'Rest day'}</h2><p>${day===4?'Easy ball control, serving, walking or comfortable mobility. Skip it if you need recovery. No intense jump training.':'Enjoy a day without a workout. Work and school load also count toward recovery.'}</p><p class="small">Regular meals, hydration and 8–10 hours of sleep support recovery.</p></div>`;
+out+=`<div class="panel"><label class="label" for="notes">Optional session notes</label><input id="notes" maxlength="300" placeholder="How did the session feel?" value="${E(l.notes)}"><div class="split" style="margin-top:13px"><button class="btn primary" data-outcome="${has?'Finished / adapted':'Day recorded'}">Save day</button><button class="btn ghost" data-outcome="Rest / skipped">Record rest</button></div><p class="small" style="margin-top:8px">Partial sessions and rest are valid. No streaks or penalties.</p></div>`;return out}
+function program(){return `${weekControls()}<section class="hero"><div class="kicker">8-week tryout block + follow-on</div><h1>${PHASES[week-1]}</h1><p class="muted">${stageText(week)}</p></section><div class="daylist">${DAYS.map((d,i)=>{let l=log(week,i),s=stats(week,i);return `<button class="daycard" data-open-day="${i}"><div class="dayletter">${d.slice(0,3)}<br><strong>${selectedDate(week,i).getDate()}</strong></div><div class="grow"><div class="title">${E(TITLE[i])}</div><div class="small">${l.outcome?E(l.outcome):s.total?s.total+' planned sets (adjustable)':E(DESC[i])}</div></div><span class="muted">›</span></button>`}).join('')}</div><div class="panel"><h2>Training phases</h2>${[['1–2','Foundation: approximately half jump volume, lighter lifting workload'],['3–5','Build gradually, only when recovered'],['6–7','Approach and block technique with maintained strength'],['8','Reduce sets and impact volume before tryouts'],['9–10','Consolidate and optionally reassess']].map(([a,b])=>`<div class="historyrow"><strong>Weeks ${a}</strong><div class="small">${E(b)}</div></div>`).join('')}</div><div class="tip">Week changes are a schedule, not permission to increase load despite pain or fatigue. No automatic weight increases. Do not restart missed workouts.</div>`}
+function progress(){let m=state.measurements,base=m[0]||{};let entries=m.filter(x=>Number.isFinite(x.standing));let last=entries[entries.length-1]||{};let chart='';if(entries.length>1){let values=entries.map(x=>x.standing),lo=Math.min(...values)-1,hi=Math.max(...values)+1;let pts=values.map((v,i)=>[30+i/(values.length-1)*260,111-(v-lo)/(hi-lo)*82]);chart=`<svg viewBox="0 0 320 142" class="chart" role="img" aria-label="Standing vertical measurement history"><path d="M30 29H290M30 70H290M30 111H290" stroke="#364b5e" stroke-width="1"/><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#a8e3e5" stroke-width="2.5"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#a8e3e5"><title>${values[i]} inches</title></circle>`).join('')}<text x="30" y="135" fill="#a7b5c8" font-size="10">First</text><text x="290" y="135" text-anchor="end" fill="#a7b5c8" font-size="10">Latest</text></svg>`}return `<section class="hero"><div class="kicker">Performance log</div><h1>Jump measurements</h1><p class="small">Occasional measurements only: baseline, week 5, week 8 or week 10. No need for daily jump tests.</p><div class="grid2"><div><div class="small">Standing baseline</div><div class="metric">${E(base.standing??'—')}″</div></div><div><div class="small">Latest standing</div><div class="metric">${E(last.standing??'—')}″</div></div></div>${chart}</section><div class="panel"><h2>Record a measurement</h2><p class="small">Only measure when rested and pain-free, with your coach’s guidance. Use the same surface, arm-swing rules and measurement method. Approach and standing measurements are separate.</p>${state.impact!=='cleared'?'<div class="notice">New jump tests are paused. You can still review previously recorded measurements.</div>':`<form id="measure"><label class="label" for="mdate">Date</label><input id="mdate" type="date" value="${localDate()}" required><label class="label" for="standing">Standing vertical (inches)</label><input id="standing" type="number" inputmode="decimal" min="0" max="100" step="0.1" placeholder="Optional"><label class="label" for="approach">Approach vertical (inches)</label><input id="approach" type="number" inputmode="decimal" min="0" max="100" step="0.1" placeholder="Optional"><label class="label" for="mnotes">Measurement notes</label><input id="mnotes" maxlength="300" placeholder="Surface / method"><button class="btn primary full" style="margin-top:14px" type="submit">Save measurement</button><p class="small" id="measureError" role="status"></p></form>`}</div><div class="panel"><h2>Measurement history</h2>${m.map((x,i)=>`<div class="historyrow"><div class="row"><div><strong>${x.date?E(x.date):'Reported baseline'}</strong><div class="small">Standing ${x.standing===null?'—':E(x.standing)+'″'} · Approach ${x.approach===null?'—':E(x.approach)+'″'}</div></div>${i?`<button class="btn ghost" data-remove="${i}" aria-label="Remove measurement ${i+1}">Remove</button>`:''}</div>${x.notes?`<div class="small">${E(x.notes)}</div>`:''}</div>`).join('')}</div><div class="panel"><h2>Session history</h2>${Object.entries(state.logs).filter(([k,l])=>l.outcome).sort((a,b)=>{let [aw,ad]=a[0].split('-').map(Number),[bw,bd]=b[0].split('-').map(Number);return bw-aw||bd-ad}).map(([k,l])=>{let [w,d]=k.split('-').map(Number);return `<button class="daycard" data-history="${k}"><span>Week ${w} · ${DAYS[d]}<br><small>${E(l.outcome)}</small></span><span>›</span></button>`}).join('')||'<p class="small">Your recorded days will appear here.</p>'}</div>`}
+function settings(){return `<section class="hero"><div class="kicker">Your setup</div><h1>Training preferences</h1><p class="small">Personalize the calendar and keep your log on your device.</p></section><div class="panel"><h2>Impact readiness</h2><p class="small">Your starting status reflects your report that you are currently pain-free, not a medical clearance. Change it if pain, swelling, instability or unusual symptoms appear. If earlier knee pain returns, consult an athletic trainer or sports clinician before resuming jumps or accelerations.</p><label class="label" for="impact">Current status</label><select id="impact"><option value="unassessed" ${state.impact==='unassessed'?'selected':''}>Unsure about readiness — pause impact</option><option value="pain" ${state.impact==='pain'?'selected':''}>Pain or symptoms — pause impact</option><option value="cleared" ${state.impact==='cleared'?'selected':''}>Currently pain-free / ready for coached training</option></select><p class="small" style="margin-top:10px">Do not do strength movements that cause pain either. Use a qualified coach and appropriate supervision.</p></div><div class="panel"><h2>Program calendar</h2><label class="label" for="start">Week 1 Monday</label><input id="start" type="date" value="${E(state.start)}"><p class="small">Choose the start of your first week. Non-Monday dates move to that week’s Monday. Existing logs are kept.</p><label class="label" for="tryoutDate">Tryout date (optional)</label><input id="tryoutDate" type="date" value="${E(state.tryout||'')}"><p class="small">Reduces training in the final week and pauses extra sessions in the last two days. Your coach’s tryout plan takes priority.</p><button class="btn full" data-action="jump-today">Go to current date</button></div><div class="panel"><h2>How to train</h2><p>Two lower-body days, one upper-body day and volleyball practice. Practice replaces extra impact work when busy. Sleep 8–10 hours, eat sufficient regular meals and hydrate.</p><p class="small">Start conservatively. Leave 2–4 reps in reserve, use comfortable range and good form. Move to a later phase only if ready; no automatic load or max testing. If fatigue or knee pain persists, speak with your coach and a healthcare professional.</p></div><div class="panel"><h2>Local data</h2><p class="small">No account, advertising or body-weight goals. Workout logs stay on this device. The optional pose model downloads code and model files from third-party servers; the app has no media-upload endpoint. Opening instructional links visits their original websites. Logs are stored in the current browser/app storage. Clearing site data or switching devices can remove them. Export a backup before changing installation.</p><div class="split"><button class="btn" data-action="export">Export log</button><button class="btn" data-action="import">Import log</button></div><input type="file" id="importFile" accept="application/json,.json" hidden><div style="margin-top:12px"><button class="btn ghost full danger" data-action="reset">Reset all local logs</button></div><p class="small" id="dataStatus" role="status"></p></div><div class="panel links"><h2>Install on iPhone</h2><p class="small">This is a web app, not a signed App Store app. On an HTTPS-hosted copy, open in Safari, Share → Add to Home Screen → Open as Web App → Add. It can cache the program for offline use after the first online visit. Local HTML file previews may not support storage or installation.</p><a href="https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios" target="_blank" rel="noopener">Apple installation instructions</a></div><div class="footer">VERT • Tryout preparation: eight-week focus, with two optional follow-on weeks. This tool is a workout organizer, not a medical assessment or a guarantee of vertical improvement.</div>`}
+function render(){nav();V.innerHTML=tab==='today'?session():tab==='plan'?program():tab==='progress'?progress():tab==='learn'?learn():tab==='scan'?scanPage():settings();save();updateTimer()}
+function changeTab(t){if(tab==='scan'&&t!=='scan')releaseMedia();tab=t;render();window.scrollTo(0,0)}
+function setrec(id,n){let l=log(week,day,true);l.sets[id]??={};l.sets[id][n]??={};return l.sets[id][n]}
+function beginTimer(sec,label){deadline=Date.now()+sec*1000;timerLabel=label||'Rest between sets';updateTimer()}
+function updateTimer(){let box=$('timer');box.hidden=!deadline;if(!deadline)return;let left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$('timerLabel').textContent=left?timerLabel:'Rest interval elapsed';$('timerTime').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')}
+setInterval(updateTimer,250);$('timerPlus').onclick=()=>{deadline=Math.max(Date.now(),deadline)+30000;updateTimer()};$('timerClose').onclick=()=>{deadline=0;updateTimer()};
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.tab){changeTab(b.dataset.tab);return}if(b.dataset.guide){guideId=b.dataset.guide;changeTab('learn');return}if(b.dataset.backguide!==undefined){guideId='';render();window.scrollTo(0,0);return}if(b.dataset.scanexercise){scanExercise=b.dataset.scanexercise;changeTab('scan');return}if(b.dataset.day!==undefined){day=Number(b.dataset.day);render();return}if(b.dataset.openDay!==undefined){day=Number(b.dataset.openDay);changeTab('today');return}if(b.dataset.history){[week,day]=b.dataset.history.split('-').map(Number);changeTab('today');return}if(b.dataset.check){if(!permitted(b.dataset.check,log()))return;let r=setrec(b.dataset.check,Number(b.dataset.set));r.done=!r.done;save();let y=window.scrollY;render();window.scrollTo(0,y);return}if(b.dataset.timer){beginTimer(Number(b.dataset.timer),b.dataset.label);return}if(b.dataset.outcome){log(week,day,true).outcome=b.dataset.outcome;save();render();window.scrollTo(0,0);return}if(b.dataset.remove){if(confirm('Remove this measurement?')){state.measurements.splice(Number(b.dataset.remove),1);render()}return}switch(b.dataset.action){case'week':week=Math.max(1,Math.min(10,week+Number(b.dataset.n)));render();break;case'jump-today':[week,day]=todaySelection();changeTab('today');break;case'export':{let a=document.createElement('a');let u=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.href=u;a.download='VERT-training-log.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),15000);break}case'import':$('importFile')?.click();break;case'reset':if(confirm('Erase all saved sessions and measurements, keeping the reported 20-inch starting baseline?')){state=defaultState();[week,day]=todaySelection();save();render()}break;}});
+document.addEventListener('input',e=>{let t=e.target;if(t.dataset.log){if(!permitted(t.dataset.id,log()))return;let v=t.value;if(v!==''&&(!Number.isFinite(Number(v))||Number(v)<0))return;setrec(t.dataset.id,Number(t.dataset.set))[t.dataset.log]=v;save()}else if(t.id==='notes'){log(week,day,true).notes=t.value.slice(0,300);save()}});
+document.addEventListener('change',async e=>{let t=e.target;switch(t.id){case'mode':log(week,day,true).mode=t.value;render();break;case'warm':log(week,day,true).warm=t.checked;save();break;case'impact':state.impact=t.value;save();render();break;case'tryoutDate':state.tryout=t.value;save();render();break;case'start':if(t.value){state.start=localDate(monday(parseDay(t.value)));[week,day]=todaySelection();render()}break;case'importFile':if(t.files[0]){try{let z=JSON.parse(await t.files[0].text());if(!validImport(z))throw Error('Not a valid VERT backup');if(confirm('Replace this device’s current log with the backup?')){state=z;save();render()}}catch(err){$('dataStatus').textContent='Import failed: '+err.message}}break;}});
+function validImport(z){if(!z||z.version!==1||(z.tryout&&!/^\d{4}-\d{2}-\d{2}$/.test(z.tryout))||!/^\d{4}-\d{2}-\d{2}$/.test(z.start)||!Number.isFinite(parseDay(z.start).getTime())||!['unassessed','pain','cleared'].includes(z.impact)||!z.logs||typeof z.logs!=='object'||Array.isArray(z.logs)||!Array.isArray(z.measurements)||!z.measurements.length||z.measurements.length>1000)return false;for(let [k,l] of Object.entries(z.logs)){if(!/^(10|[1-9])-[0-6]$/.test(k)||!l||!['plan','practice','recovery'].includes(l.mode)||typeof l.sets!=='object'||l.sets===null||typeof l.notes!=='string'||typeof l.outcome!=='string')return false;for(let [id,s] of Object.entries(l.sets)){if(!Object.hasOwn(EX,id)||!s||typeof s!=='object')return false;for(let [n,r] of Object.entries(s)){if(!/^[0-3]$/.test(n)||!r||typeof r!=='object')return false}}}return z.measurements.every(m=>m&&typeof m.date==='string'&&typeof m.notes==='string'&&['standing','approach'].every(k=>m[k]===null||Number.isFinite(m[k])&&m[k]>=0&&m[k]<=100))}
+document.addEventListener('submit',e=>{if(e.target.id!=='measure')return;e.preventDefault();if(state.impact!=='cleared')return;let s=$('standing').value,a=$('approach').value;if(s===''&&a===''){$('measureError').textContent='Enter at least one measurement.';return}state.measurements.push({date:$('mdate').value,week,standing:s===''?null:Number(s),approach:a===''?null:Number(a),notes:$('mnotes').value.slice(0,300)});save();render()});
+const GUIDES={
+  "pogo": {
+    "title": "Low pogo jumps",
+    "category": "Jump & speed",
+    "pose": "pogo",
+    "phases": [
+      "Ready",
+      "Small rebound"
+    ],
+    "steps": [
+      "Stand tall on a clear, non-slip court with feet roughly hip-width.",
+      "Keep the hops low and let the ankles drive the movement.",
+      "Let the knees remain soft as you land and rebound smoothly.",
+      "Reset if rhythm, balance or quiet landing deteriorates."
+    ],
+    "cue": "Small and springy; do not chase height.",
+    "mistake": "Turning every hop into a deep squat or stiff-legged landing.",
+    "review": "Review rhythm and landing control over several reps; a single frame cannot measure contact time.",
+    "refs": [
+      {
+        "label": "Pogo Series — BT Exceleration",
+        "url": "https://www.btexceleration.com/free-video-library",
+        "kind": "Video library · select Pogo Series"
+      },
+      {
+        "label": "Pogo jump demonstration — OSI Athletics",
+        "url": "https://www.osi-athletics.com/workouts/athletic-foundations/play?item=5",
+        "kind": "Exercise page; use VERT volume"
+      }
+    ]
+  },
+  "cmj": {
+    "title": "Countermovement jump",
+    "category": "Jump & speed",
+    "pose": "jump",
+    "phases": [
+      "Load",
+      "Rise",
+      "Land"
+    ],
+    "steps": [
+      "Stand on a clear court and settle your feet.",
+      "Make a comfortable quick dip, with hips and knees bending together and arms moving behind you.",
+      "Extend upward with a coordinated arm swing.",
+      "Land with both feet under control, soften hips and knees, then reset."
+    ],
+    "cue": "Quick dip, coordinated rise, quiet landing.",
+    "mistake": "Dropping too deep, leaning excessively, or treating landings as an afterthought.",
+    "review": "Compare load, takeoff and landing frames; do not judge jump height from a still.",
+    "refs": [
+      {
+        "label": "NASM Squat Jump — exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Squat Jump · demonstration"
+      },
+      {
+        "label": "USA Volleyball — Landing Mechanics in Volleyball",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Coach education video library"
+      }
+    ]
+  },
+  "broad": {
+    "title": "Standing broad jump",
+    "category": "Jump & speed",
+    "pose": "broad",
+    "phases": [
+      "Load",
+      "Travel",
+      "Stick"
+    ],
+    "steps": [
+      "Choose a clear flat landing area and leave room beyond it.",
+      "Load with a comfortable hip/knee bend and arms behind you.",
+      "Jump forward, reaching arms forward as the legs extend.",
+      "Absorb the landing, hold your balance, then walk back to reset."
+    ],
+    "cue": "Controlled distance, steady landing.",
+    "mistake": "Reaching too far forward and losing control on landing.",
+    "review": "Review a side clip; compare start, flight and stable landing. Do not add distance if balance suffers.",
+    "refs": [
+      {
+        "label": "XL Athlete — Standing Broad Jump",
+        "url": "https://www.xlathlete.com/exercises/standing-broad-jump/",
+        "kind": "Exercise video"
+      },
+      {
+        "label": "BT Exceleration — Standing Broad Jump",
+        "url": "https://www.btexceleration.com/free-video-library",
+        "kind": "Video library · select Standing Broad Jump"
+      }
+    ]
+  },
+  "squat": {
+    "title": "Barbell back squat",
+    "category": "Strength",
+    "pose": "squat",
+    "phases": [
+      "Setup",
+      "Lower",
+      "Stand"
+    ],
+    "steps": [
+      "Use a coach-supervised rack with properly set safety arms and a manageable load.",
+      "Place the bar on your upper back as taught, establish a stable stance and brace comfortably.",
+      "Bend hips and knees together; keep full-foot contact and knees tracking naturally with toes.",
+      "Descend only through a controlled comfortable range, then stand smoothly and rerack."
+    ],
+    "cue": "Whole-foot pressure; smooth repeatable path.",
+    "mistake": "Grinding, losing balance, or forcing a depth that changes your control.",
+    "review": "Film from the side with full body and bar in frame; coach checks bar path, depth and foot pressure.",
+    "refs": [
+      {
+        "label": "ACE Back Squat — exercise photos",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "Rehab 2 Perform — Back Squat",
+        "url": "https://sportstraininglibrary.com/watch/back-squat/",
+        "kind": "Short exercise video"
+      }
+    ]
+  },
+  "rdl": {
+    "title": "Romanian deadlift",
+    "category": "Strength",
+    "pose": "hinge",
+    "phases": [
+      "Stand",
+      "Hinge",
+      "Return"
+    ],
+    "steps": [
+      "Start upright with a light, coach-approved bar or dumbbells close to thighs.",
+      "Keep knees softly bent and send the hips backward.",
+      "Lower only as far as you can maintain a comfortable long spine and feel controlled hamstring tension.",
+      "Return by bringing the hips forward; finish tall, not leaning backward."
+    ],
+    "cue": "Hips back; weights close.",
+    "mistake": "Squatting the weight down, rounding or overreaching.",
+    "review": "Compare side-view hip and knee motion. The scanner cannot determine spinal loading.",
+    "refs": [
+      {
+        "label": "USA Volleyball Strength 101 — bodyweight hinge",
+        "url": "https://www.youtube.com/watch?v=hVaNa3BbEHg",
+        "kind": "Video · 2:20 hinge demonstration"
+      },
+      {
+        "label": "NASM Barbell RDL",
+        "url": "https://www.nasm.org/resource-center/exercise-library/romanian-deadlift-barbell",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "ACE Romanian Deadlift",
+        "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "split": {
+    "title": "Bulgarian split squat",
+    "category": "Strength",
+    "pose": "split",
+    "phases": [
+      "Setup",
+      "Lower",
+      "Rise"
+    ],
+    "steps": [
+      "Use a stable low support behind you and a stance that permits balance.",
+      "Rest the rear foot on the support; the front leg does most of the work.",
+      "Lower under control while the front foot remains planted.",
+      "Stand through the front foot. Complete both sides, using support or an easier split squat if needed."
+    ],
+    "cue": "Stable front foot, smooth descent.",
+    "mistake": "Wobbling under too much load or forcing a long uncomfortable stance.",
+    "review": "Film both sides at a slight side angle; balance and actual foot support matter more than angle targets.",
+    "refs": [
+      {
+        "label": "NASM Bulgarian Split Squat",
+        "url": "https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "ACE exercise comparison with photos",
+        "url": "https://www.acefitness.org/continuing-education/prosource/december-2014/5153/essential-exercises-for-an-optimal-strength-training-workout/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "NASM demo library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Bulgarian Split Squat"
+      }
+    ]
+  },
+  "calf": {
+    "title": "Straight-knee machine calf raise",
+    "category": "Strength",
+    "pose": "calf",
+    "phases": [
+      "Lower",
+      "Rise"
+    ],
+    "steps": [
+      "Adjust the machine with a coach; place the balls of both feet securely on its platform.",
+      "Keep knees comfortably extended, not locked; lower heels only within a comfortable range.",
+      "Lift heels in a controlled arc without bouncing.",
+      "Pause briefly, return smoothly, and step away only after securing the machine."
+    ],
+    "cue": "Ankles move; knees and trunk stay controlled.",
+    "mistake": "Bouncing off the bottom or losing foot contact.",
+    "review": "Check ankle excursion and stability from the side.",
+    "refs": [
+      {
+        "label": "ACE exercise library — calf raise",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+        "kind": "Photo library; select matching machine"
+      },
+      {
+        "label": "NASM exercise demonstration library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Leg Press Calf Raise if using that machine"
+      }
+    ]
+  },
+  "pallof": {
+    "title": "Pallof press",
+    "category": "Strength",
+    "pose": "pallof",
+    "phases": [
+      "At chest",
+      "Press out"
+    ],
+    "steps": [
+      "Set a cable or band around chest height with light resistance.",
+      "Stand sideways to the anchor and hold the handle at your chest.",
+      "Press hands away without turning hips or shoulders; breathe normally.",
+      "Bring hands back slowly; repeat on the other side."
+    ],
+    "cue": "Resist rotation rather than pulling harder.",
+    "mistake": "Letting the cable twist your trunk or leaning away.",
+    "review": "Film from front or slight diagonal; assess trunk and hip rotation, not a rigid angle.",
+    "refs": [
+      {
+        "label": "ACE anti-rotation exercise photos",
+        "url": "https://www.acefitness.org/resources/pros/expert-articles/5625/7-exercises-to-create-an-anti-rotation-progression-sequence/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "XL Athlete exercise video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search Pallof / anti-rotation"
+      }
+    ]
+  },
+  "incline": {
+    "title": "Incline dumbbell press",
+    "category": "Strength",
+    "pose": "press",
+    "phases": [
+      "Lower",
+      "Press"
+    ],
+    "steps": [
+      "Set a stable incline bench and use a weight a coach can help you control.",
+      "Set feet firmly and support your head and back on the bench.",
+      "Lower the dumbbells toward upper chest level in a comfortable path, wrists steady.",
+      "Press up smoothly, without arching or bouncing; get assistance to finish safely."
+    ],
+    "cue": "Supported torso, wrists over elbows.",
+    "mistake": "Flared or uncomfortable shoulders and lost bench contact.",
+    "review": "Use a side-oblique view. The scanner cannot see internal shoulder stress.",
+    "refs": [
+      {
+        "label": "ACE Incline Chest Press — photos",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Two-Arm Incline Dumbbell Chest Press"
+      }
+    ]
+  },
+  "pull": {
+    "title": "Pull-up / lat pulldown",
+    "category": "Strength",
+    "pose": "pull",
+    "phases": [
+      "Reach",
+      "Pull"
+    ],
+    "steps": [
+      "Use an assisted pull-up or the lat pulldown if needed to stay controlled.",
+      "Take a comfortable grip with arms extended and torso stable.",
+      "Pull elbows downward without swinging or jerking; for pulldown, bring the bar toward the upper chest.",
+      "Return slowly through a comfortable range."
+    ],
+    "cue": "Drive elbows down, not behind the neck.",
+    "mistake": "Using momentum or pulling a bar behind the head.",
+    "review": "Film torso and elbows; avoid comparing different machine or grip setups.",
+    "refs": [
+      {
+        "label": "ACE Seated Lat Pulldown — photos",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Pull-Up / Band Assisted Pull-Up"
+      }
+    ]
+  },
+  "row": {
+    "title": "Chest-supported row",
+    "category": "Strength",
+    "pose": "row",
+    "phases": [
+      "Reach",
+      "Row"
+    ],
+    "steps": [
+      "Set an incline bench and rest chest on the pad with feet stable.",
+      "Let arms hang naturally with the weights under the shoulders.",
+      "Draw elbows back smoothly without lifting your chest or shrugging.",
+      "Lower until arms return to a comfortable reach."
+    ],
+    "cue": "Pull with your back while staying supported.",
+    "mistake": "Jerking the torso off the bench.",
+    "review": "Film from the side so the bench and elbow path are visible.",
+    "refs": [
+      {
+        "label": "XL Athlete video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Find Dumbbell Two Arm Prone Row / chest-supported row"
+      },
+      {
+        "label": "ACE movement library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+        "kind": "Row variations · use supported version"
+      }
+    ]
+  },
+  "landmine": {
+    "title": "Landmine press",
+    "category": "Strength",
+    "pose": "landmine",
+    "phases": [
+      "Rack",
+      "Diagonal press"
+    ],
+    "steps": [
+      "Use a secure landmine attachment and light resistance, with a coach checking the setup.",
+      "Hold the bar end near one shoulder with a stable stance.",
+      "Press diagonally upward along the bar arc without twisting or arching.",
+      "Return slowly to the start, then switch arms."
+    ],
+    "cue": "Reach along the bar path.",
+    "mistake": "Forcing a straight vertical path or leaning back.",
+    "review": "Keep the attachment and entire arm visible. This scanner does not assess the loaded bar.",
+    "refs": [
+      {
+        "label": "XL Athlete strength video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search Landmine Press; choose standing single-arm"
+      },
+      {
+        "label": "ACE exercise library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+        "kind": "General shoulder movement references"
+      }
+    ]
+  },
+  "external": {
+    "title": "Cable external rotation",
+    "category": "Strength",
+    "pose": "rotate",
+    "phases": [
+      "Inward",
+      "Rotate out"
+    ],
+    "steps": [
+      "Set a light cable around elbow height and stand sideways.",
+      "Keep elbow bent and close to your side; a small towel can help.",
+      "Rotate the forearm outward while the upper arm and torso stay steady.",
+      "Return slowly and switch sides."
+    ],
+    "cue": "Small controlled shoulder rotation.",
+    "mistake": "Moving your whole trunk or choosing too much resistance.",
+    "review": "Use front view and observe elbow stability; camera cannot assess internal joint position.",
+    "refs": [
+      {
+        "label": "ANCORE video exercise library",
+        "url": "https://go.ancoretraining.com/exercise-library",
+        "kind": "Find External Rotation"
+      }
+    ]
+  },
+  "face": {
+    "title": "Face pull",
+    "category": "Strength",
+    "pose": "face",
+    "phases": [
+      "Reach",
+      "Pull to face"
+    ],
+    "steps": [
+      "Set a rope attachment around upper chest or face height, with a light load.",
+      "Take a steady stance, hold both ends, and let arms reach comfortably.",
+      "Pull rope ends toward the sides of your face while elbows move back comfortably.",
+      "Return under control; avoid forcing shoulders to end range."
+    ],
+    "cue": "Smooth pull, steady torso.",
+    "mistake": "Leaning back or yanking the rope.",
+    "review": "Review elbow path and torso stability from an oblique view.",
+    "refs": [
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Face Pull"
+      },
+      {
+        "label": "ANCORE video library",
+        "url": "https://go.ancoretraining.com/exercise-library",
+        "kind": "Single-arm face pull is a related demonstration"
+      }
+    ]
+  },
+  "deadbug": {
+    "title": "Dead bug",
+    "category": "Core",
+    "pose": "deadbug",
+    "phases": [
+      "Setup",
+      "Extend"
+    ],
+    "steps": [
+      "Lie on your back, knees and hips comfortably bent, arms reaching up.",
+      "Breathe and maintain a comfortable stable trunk position.",
+      "Extend one leg and the opposite arm slowly within your control.",
+      "Return and alternate sides; use a shorter reach if your trunk shifts."
+    ],
+    "cue": "Slow reach; steady trunk and breathing.",
+    "mistake": "Arching the lower back to reach farther.",
+    "review": "Use a side clip; visual review is more useful than one ideal angle.",
+    "refs": [
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Dead Bug"
+      }
+    ]
+  },
+  "approach": {
+    "title": "Volleyball approach jump",
+    "category": "Volleyball",
+    "pose": "approach",
+    "phases": [
+      "Early steps",
+      "Penultimate",
+      "Plant & rise"
+    ],
+    "steps": [
+      "For a right-handed three-step approach, rehearse left–right–left; mirror for left-handed hitting.",
+      "Build speed gradually instead of sprinting from the start.",
+      "Use a longer second-to-last step with both arms back, then a quick closing plant.",
+      "Coordinate both arms up as you rise, land on your side of the net under control. Ask your coach to fit the approach to the set."
+    ],
+    "cue": "Slow to fast; long step, quick close.",
+    "mistake": "Starting too fast or drifting excessively toward the net.",
+    "review": "Use slow-motion side footage of the last steps; one frame cannot identify timing or ball contact.",
+    "refs": [
+      {
+        "label": "USA Volleyball — Keys to a Powerful Attack",
+        "url": "https://www.youtube.com/watch?v=DmE7r0Dvd0U",
+        "kind": "Video · step-close 1:30"
+      },
+      {
+        "label": "Art of Coaching Volleyball — three-step approach",
+        "url": "https://aoc.setupwp.io/3-step-approach-drill-for-young-volleyball-players/",
+        "kind": "Video · footwork and arms"
+      },
+      {
+        "label": "Animated three- and four-step footwork",
+        "url": "https://learnvolley.com/drills/approach-footwork",
+        "kind": "Visual footwork animation"
+      },
+      {
+        "label": "USA Volleyball attacking tips",
+        "url": "https://usavolleyball.org/resource/pro-tips-for-attacking-middle-blockers/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "block": {
+    "title": "Volleyball block jump",
+    "category": "Volleyball",
+    "pose": "block",
+    "phases": [
+      "Ready",
+      "Reach",
+      "Land"
+    ],
+    "steps": [
+      "Start balanced near the net, with hands ready around shoulder height.",
+      "Read the setter and attacker; move using the footwork your coach teaches.",
+      "Plant both feet and jump vertically, extending your arms toward the net without touching it.",
+      "Land balanced on your own side, reset and prepare for the next action."
+    ],
+    "cue": "Get square before jumping; hands ready.",
+    "mistake": "Drifting under the net or jumping before reading the play.",
+    "review": "Film from a safe distance; review foot plant and hand position, not only height.",
+    "refs": [
+      {
+        "label": "USA Volleyball — staying square",
+        "url": "https://usavolleyball.org/resource/staying-square-to-the-volleyball-net-while-blocking-five-steps/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "Art of Coaching Volleyball — blocking footwork",
+        "url": "https://www.youtube.com/watch?v=QRgANLdhOLU",
+        "kind": "Coaching video · read and move"
+      },
+      {
+        "label": "USAVlearn blocking basics",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Coach education video library"
+      }
+    ]
+  },
+  "sprint": {
+    "title": "Short accelerations",
+    "category": "Jump & speed",
+    "pose": "sprint",
+    "phases": [
+      "Start",
+      "Drive",
+      "Rise"
+    ],
+    "steps": [
+      "Warm up completely on a clear, flat, non-slip lane with room to slow down.",
+      "Use a comfortable standing start, with a small forward lean.",
+      "Push away from the ground and coordinate opposite arm and leg movement as you accelerate progressively.",
+      "Slow down gradually past the finish and take full recovery. Stop if discomfort or form breakdown occurs."
+    ],
+    "cue": "Smooth acceleration and relaxed control.",
+    "mistake": "Forcing long reaching strides or rushing recovery.",
+    "review": "A coach filming from the side can review start and early steps; this scanner does not measure velocity.",
+    "refs": [
+      {
+        "label": "BT Exceleration — sprint technique",
+        "url": "https://www.btexceleration.com/free-video-library",
+        "kind": "Video library · 2 Point Stance / warm-up"
+      },
+      {
+        "label": "XL Athlete video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search sprint acceleration / speed drills"
+      }
+    ]
+  },
+  "front": {
+    "title": "Front squat / goblet squat",
+    "category": "Strength",
+    "pose": "goblet",
+    "phases": [
+      "Setup",
+      "Lower",
+      "Stand"
+    ],
+    "steps": [
+      "Choose a goblet squat or coach-taught front squat and manageable load.",
+      "Hold the weight close to the front of the torso and establish a stable stance.",
+      "Bend hips and knees together with whole feet supported; choose a comfortable depth.",
+      "Stand smoothly without losing the weight position."
+    ],
+    "cue": "Stay balanced through the whole foot.",
+    "mistake": "Forcing a front rack or losing balance trying to reach depth.",
+    "review": "Film side view and get rack setup checked by a coach.",
+    "refs": [
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Goblet Squat / Dumbbell Front Squat"
+      },
+      {
+        "label": "ACE squat and split squat photos",
+        "url": "https://www.acefitness.org/continuing-education/prosource/december-2014/5153/essential-exercises-for-an-optimal-strength-training-workout/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "hip": {
+    "title": "Hip thrust",
+    "category": "Strength",
+    "pose": "hip",
+    "phases": [
+      "Low",
+      "Extend"
+    ],
+    "steps": [
+      "Use a stable bench and a coach-checked setup; learn the movement unloaded first.",
+      "Place feet securely and support upper back on the bench.",
+      "Raise hips smoothly until your torso and thighs approach a comfortable aligned position.",
+      "Lower under control; stop before arching through your lower back."
+    ],
+    "cue": "Finish with hips, not lower-back extension.",
+    "mistake": "A loose bench or overextending at the top.",
+    "review": "Review side view including bench, knees and torso; no force measurement.",
+    "refs": [
+      {
+        "label": "ACE hip thrust explanation",
+        "url": "https://www.acefitness.org/continuing-education/certified/november-2019/7403/understanding-the-barbell-hip-thrust/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "XL Athlete video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search double-leg hip thrust"
+      }
+    ]
+  },
+  "curl": {
+    "title": "Hamstring curl",
+    "category": "Strength",
+    "pose": "curl",
+    "phases": [
+      "Extend",
+      "Curl"
+    ],
+    "steps": [
+      "Have the machine adjusted to your size with the knee near its pivot.",
+      "Start with the pads secure and a comfortable knee range.",
+      "Bend the knees to bring the pad back smoothly, keeping hips supported.",
+      "Control the return; do not jerk the weight or arch your back."
+    ],
+    "cue": "Smooth knee motion, stable hips.",
+    "mistake": "Incorrect pad setup or lifting your hips.",
+    "review": "Film only with permission and make sure the machine pivot and pad are visible.",
+    "refs": [
+      {
+        "label": "ACE Lying Hamstrings Curl — photos",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "NASM exercise library",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Lying Leg Curl / Seated Leg Curl"
+      }
+    ]
+  },
+  "bentcalf": {
+    "title": "Bent-knee calf raise",
+    "category": "Strength",
+    "pose": "bentcalf",
+    "phases": [
+      "Lower",
+      "Rise"
+    ],
+    "steps": [
+      "Use a seated calf machine with pads positioned comfortably above the knees.",
+      "Place both feet securely on the platform, knees bent.",
+      "Raise heels in a smooth controlled arc.",
+      "Return to a comfortable stretch without bouncing; secure the machine before exiting."
+    ],
+    "cue": "Move at the ankle, keep knees stable.",
+    "mistake": "Forcing a stretch or shifting the feet off the platform.",
+    "review": "Review side view, including pad and foot platform.",
+    "refs": [
+      {
+        "label": "ACE calf movement photo library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+        "kind": "Choose seated calf raise"
+      },
+      {
+        "label": "XL Athlete video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search seated calf raise"
+      }
+    ]
+  },
+  "copenhagen": {
+    "title": "Short-lever Copenhagen plank",
+    "category": "Core",
+    "pose": "copenhagen",
+    "phases": [
+      "Setup",
+      "Hold"
+    ],
+    "steps": [
+      "Place a forearm on the floor, shoulder over elbow, beside a secure low bench.",
+      "Rest the top knee and lower thigh on the bench; bend the bottom leg for support as needed.",
+      "Lift the hips into a comfortable side-plank line and breathe normally.",
+      "Lower slowly; switch sides. Choose ordinary side plank if not ready for this variation."
+    ],
+    "cue": "Use the short lever and stay comfortable.",
+    "mistake": "Starting with the long-lever version or sagging under fatigue.",
+    "review": "Coach should verify support; use side view to see hip position.",
+    "refs": [
+      {
+        "label": "NASM side plank — foundation",
+        "url": "https://www.nasm.org/workout-exercise-guidance",
+        "kind": "Find Side Plank; easier regression"
+      },
+      {
+        "label": "XL Athlete exercise video library",
+        "url": "https://www.xlathlete.com/exercises/",
+        "kind": "Search short-lever Copenhagen plank"
+      }
+    ]
+  },
+  "hit": {
+    "title": "Spike / hitting mechanics",
+    "category": "Volleyball",
+    "pose": "hit",
+    "phases": [
+      "Arm ready",
+      "Contact",
+      "Finish"
+    ],
+    "steps": [
+      "Read the set and choose your approach with your coach.",
+      "After a balanced plant, raise the non-hitting arm to locate the ball.",
+      "Reach the hitting hand toward the ball in front of the hitting shoulder, using a comfortable arm swing.",
+      "Follow through naturally, land under control and transition back to play."
+    ],
+    "cue": "Time the ball; reach, do not force your shoulder.",
+    "mistake": "Swinging late behind your head or sacrificing landing for contact.",
+    "review": "Review actual ball position and footwork in a clip. The scanner tracks joints, not the ball.",
+    "refs": [
+      {
+        "label": "USA Volleyball — Keys to a Powerful Attack",
+        "url": "https://www.youtube.com/watch?v=DmE7r0Dvd0U",
+        "kind": "Video · 2:00 non-hitting arm, 2:45 timing"
+      },
+      {
+        "label": "USAVlearn Attack Fundamentals",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Video education library"
+      }
+    ]
+  },
+  "pass": {
+    "title": "Forearm passing / serve receive",
+    "category": "Volleyball",
+    "pose": "pass",
+    "phases": [
+      "Ready",
+      "Platform",
+      "Finish"
+    ],
+    "steps": [
+      "Read the server early and move toward the predicted ball path.",
+      "Settle into a balanced position and bring forearms together to make a platform.",
+      "Angle the platform toward the target and make controlled contact.",
+      "Hold the platform briefly, then move into the next responsibility."
+    ],
+    "cue": "Read early; angle and hold the platform.",
+    "mistake": "Swinging arms wildly or waiting until contact to move.",
+    "review": "Review the approach to contact, elbow/platform and target; no ball tracking from pose scanner.",
+    "refs": [
+      {
+        "label": "USA Volleyball — Passing with Justine Wong-Orantes",
+        "url": "https://www.youtube.com/watch?v=f7VpIN_aD5w",
+        "kind": "Video · 0:37 angle, 1:10 platform"
+      },
+      {
+        "label": "USA Volleyball — five passing keys",
+        "url": "https://usavolleyball.org/resource/five-keys-to-better-passing/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "set": {
+    "title": "Overhead setting",
+    "category": "Volleyball",
+    "pose": "set",
+    "phases": [
+      "Ready",
+      "Contact",
+      "Release"
+    ],
+    "steps": [
+      "Move under the ball in a balanced position; orient to your intended target.",
+      "Raise hands above the forehead with relaxed fingers and bent elbows.",
+      "Meet the ball with both hands and extend smoothly toward the target.",
+      "Finish balanced, then prepare for the next play. Practice with a coach-tossed ball or partner."
+    ],
+    "cue": "Arrive early; balanced two-hand release.",
+    "mistake": "Reaching late from an unstable position or forcing wrists.",
+    "review": "Review footwork and ball release with a coach; body pose alone cannot judge legal contact.",
+    "refs": [
+      {
+        "label": "USA Volleyball — setting and overhead passing",
+        "url": "https://usavolleyball.org/resources-for-athletes/volleyball-specific-skills/",
+        "kind": "Skill resource and setting video"
+      },
+      {
+        "label": "USA Volleyball — setting lesson plans",
+        "url": "https://usavolleyball.org/resources-for-coaches/lesson-plans/",
+        "kind": "Coaching drills"
+      }
+    ]
+  },
+  "serve": {
+    "title": "Standing float serve",
+    "category": "Volleyball",
+    "pose": "serve",
+    "phases": [
+      "Toss",
+      "Contact",
+      "Finish"
+    ],
+    "steps": [
+      "Start behind the service line with a comfortable staggered stance.",
+      "Make a consistent small toss in front of the hitting shoulder.",
+      "Contact the ball with a firm open hand and controlled swing toward your target.",
+      "Finish balanced and move into court. Learn consistency before adding a jump serve."
+    ],
+    "cue": "Repeatable toss and contact.",
+    "mistake": "Chasing an inconsistent toss or forcing an oversized swing.",
+    "review": "Film the toss and contact; the scanner cannot track the ball or evaluate spin.",
+    "refs": [
+      {
+        "label": "USA Volleyball — serving resources",
+        "url": "https://usavolleyball.org/resources-for-athletes/volleyball-specific-skills/",
+        "kind": "Serving guides / skill resources"
+      },
+      {
+        "label": "USA Volleyball serving lesson",
+        "url": "https://usavolleyball.org/resources-for-coaches/lesson-plans/",
+        "kind": "Coaching drills"
+      }
+    ]
+  },
+  "defend": {
+    "title": "Ready position & defensive shuffle",
+    "category": "Volleyball",
+    "pose": "defend",
+    "phases": [
+      "Ready",
+      "Move",
+      "Reset"
+    ],
+    "steps": [
+      "Start with a comfortable athletic stance and eyes on the play.",
+      "Take a controlled lateral step, then bring the trailing foot across the space without crossing unless your coach teaches that pattern.",
+      "Stay balanced as you track the ball; adjust posture to the actual play.",
+      "Reset the stance or form your platform for the next contact."
+    ],
+    "cue": "Read first; efficient feet, stable finish.",
+    "mistake": "Taking unnecessary choppy steps or moving blindly.",
+    "review": "Review movement in relation to the attacker and ball, not a fixed knee angle.",
+    "refs": [
+      {
+        "label": "USAVlearn Split Step for Block and Defense",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Video education library"
+      },
+      {
+        "label": "USA Volleyball defensive skills",
+        "url": "https://usavolleyball.org/resources-for-athletes/volleyball-specific-skills/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "landing": {
+    "title": "Two-foot landing",
+    "category": "Volleyball",
+    "pose": "jump",
+    "phases": [
+      "Air",
+      "Absorb",
+      "Reset"
+    ],
+    "steps": [
+      "Choose a clear landing area on your own side of the net.",
+      "Meet the floor with balanced feet and allow ankle, knee and hip motion to absorb landing.",
+      "Keep knees tracking comfortably with the toes as balance settles.",
+      "Reset before repeating. Do not add jump intensity while landings deteriorate."
+    ],
+    "cue": "Quiet, balanced, adaptable landing.",
+    "mistake": "A stiff noisy landing, inward collapse or uncontrolled drift.",
+    "review": "Use front and side clips to discuss balance and timing with a coach. A still cannot estimate landing forces.",
+    "refs": [
+      {
+        "label": "USAVlearn — Landing Mechanics in Volleyball",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Video examples from national-team staff"
+      }
+    ]
+  },
+  "footwork": {
+    "title": "Blocking shuffle / crossover",
+    "category": "Volleyball",
+    "pose": "defend",
+    "phases": [
+      "Ready",
+      "Travel",
+      "Plant"
+    ],
+    "steps": [
+      "Start square to the net and watch the setter.",
+      "For a small adjustment, shuffle using coach-taught footwork; for longer movement, learn the crossover pattern with your coach.",
+      "Finish the travel by planting balanced on both feet facing the net.",
+      "Add a controlled block only when the movement and landing area are clear."
+    ],
+    "cue": "Move efficiently and arrive balanced.",
+    "mistake": "Trying to jump before completing the plant.",
+    "review": "Review steps at slow playback, including net and both feet.",
+    "refs": [
+      {
+        "label": "Art of Coaching Volleyball — tempo and footwork",
+        "url": "https://www.youtube.com/watch?v=QRgANLdhOLU",
+        "kind": "Coaching video"
+      },
+      {
+        "label": "USA Volleyball blocking tips",
+        "url": "https://usavolleyball.org/resource/staying-square-to-the-volleyball-net-while-blocking-five-steps/",
+        "kind": "Guide / photos"
+      }
+    ]
+  },
+  "tryout": {
+    "title": "Tryout skills & communication",
+    "category": "Volleyball",
+    "pose": "defend",
+    "phases": [
+      "Ready",
+      "React",
+      "Reset"
+    ],
+    "steps": [
+      "Follow your team warm-up and demonstrate familiar skills, not new risky drills.",
+      "Call the ball clearly, track your assignment and transition between plays.",
+      "Aim for a useful repeatable pass, set, serve or attack rather than forcing every ball.",
+      "Reset after errors and ask your coach about positional priorities."
+    ],
+    "cue": "Reliable contact, effort, awareness and teamwork.",
+    "mistake": "Adding exhausting extra conditioning on the day before tryouts.",
+    "review": "A coach can evaluate decisions, communication and gameplay; a pose scan cannot.",
+    "refs": [
+      {
+        "label": "USA Volleyball skill lesson plans",
+        "url": "https://usavolleyball.org/resources-for-coaches/lesson-plans/",
+        "kind": "Guide / photos"
+      },
+      {
+        "label": "USAVlearn — Better the Ball",
+        "url": "https://usavolleyball.org/usavlearn/",
+        "kind": "Video education library"
+      }
+    ]
+  }
+};
+// Original schematic movement figures. Coordinate units are illustrative, not target joint angles.
+const POSES={
+ stand:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[67,72],[68,104],[87,72],[87,105]],
+ dip:[[89,47],[84,65],[62,105],[92,128],[75,169],[90,169],[56,83],[38,68],[75,88],[52,101]],
+ jump:[[79,10],[79,29],[78,71],[78,110],[78,144],[89,147],[64,8],[60,-9],[94,7],[98,-10]],
+ landing:[[84,45],[80,63],[64,104],[91,130],[76,169],[90,169],[57,80],[48,96],[93,85],[111,89]],
+ broadair:[[107,25],[101,43],[90,85],[115,108],[129,140],[141,144],[120,47],[142,45],[119,58],[142,61]],
+ heel:[[77,16],[77,37],[77,85],[76,124],[69,159],[84,169],[67,65],[67,97],[87,65],[87,97]],
+ squatstand:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[64,57],[52,44],[90,57],[102,44]],
+ squatlow:[[87,58],[82,75],[54,119],[89,135],[76,169],[90,169],[64,89],[52,77],[98,85],[106,74]],
+ hinge:[[121,70],[106,76],[58,91],[68,128],[75,169],[88,169],[104,109],[101,139],[116,107],[112,139]],
+ hang:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[67,77],[67,108],[87,77],[87,108]],
+ splitstand:[[78,23],[78,43],[78,89],[105,130],[115,169],[126,169],[68,74],[66,106],[89,74],[89,106]],
+ splitlow:[[81,54],[78,74],[74,114],[109,130],[115,169],[130,169],[67,103],[66,132],[90,104],[90,132]],
+ goblet:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[94,62],[105,47],[86,66],[100,50]],
+ gobletlow:[[87,56],[83,74],[55,118],[92,133],[75,169],[89,169],[105,90],[117,74],[98,91],[109,76]],
+ pallof1:[[77,22],[77,43],[77,90],[77,130],[77,169],[91,169],[93,65],[102,49],[93,70],[103,54]],
+ pallof2:[[77,22],[77,43],[77,90],[77,130],[77,169],[91,169],[111,49],[140,49],[110,55],[140,55]],
+ presslow:[[43,48],[56,61],[85,112],[112,128],[114,169],[128,169],[64,92],[66,57],[90,73],[92,44]],
+ presshigh:[[43,48],[56,61],[85,112],[112,128],[114,169],[128,169],[62,36],[66,10],[87,39],[92,12]],
+ pullhigh:[[78,35],[78,53],[78,98],[104,119],[106,169],[121,169],[51,32],[51,6],[105,32],[105,6]],
+ pulllow:[[78,35],[78,53],[78,98],[104,119],[106,169],[121,169],[52,86],[51,48],[104,86],[105,48]],
+ rowreach:[[112,55],[100,69],[67,116],[100,137],[108,169],[122,169],[99,107],[99,146],[112,103],[112,140]],
+ rowpull:[[112,55],[100,69],[67,116],[100,137],[108,169],[122,169],[71,87],[94,105],[84,83],[104,105]],
+ landrack:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[95,67],[104,42],[67,78],[68,108]],
+ landpress:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[112,29],[140,8],[67,78],[68,108]],
+ rotin:[[80,22],[80,42],[80,90],[79,128],[78,169],[91,169],[60,76],[84,73],[98,75],[97,105]],
+ rotout:[[80,22],[80,42],[80,90],[79,128],[78,169],[91,169],[60,76],[29,72],[98,75],[97,105]],
+ facestart:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[108,42],[141,42],[107,47],[141,47]],
+ faceend:[[77,22],[77,42],[77,90],[76,128],[75,169],[88,169],[97,69],[96,39],[96,63],[95,35]],
+ dead1:[[27,143],[44,150],[91,150],[91,102],[131,102],[140,109],[48,117],[48,86],[57,116],[57,85]],
+ dead2:[[27,143],[44,150],[91,150],[124,133],[157,143],[163,149],[20,111],[1,91],[57,116],[57,85]],
+ stride:[[94,23],[90,44],[68,89],[104,114],[123,166],[136,167],[73,58],[50,85],[107,66],[130,47]],
+ sprdrive:[[105,32],[93,50],[63,93],[102,109],[91,144],[106,145],[66,56],[49,89],[113,72],[126,52]],
+ blockready:[[78,31],[78,50],[78,98],[96,128],[82,169],[96,169],[57,64],[57,36],[99,64],[99,36]],
+ blockair:[[78,11],[78,30],[78,72],[78,109],[78,142],[89,145],[61,8],[61,-10],[95,8],[95,-10]],
+ hiplow:[[30,82],[43,101],[84,141],[120,125],[121,169],[136,169],[65,114],[85,139],[73,109],[92,134]],
+ hiphigh:[[30,74],[43,91],[90,92],[132,93],[132,169],[146,169],[65,102],[85,91],[76,105],[99,92]],
+ curlstart:[[18,104],[40,118],[91,119],[122,122],[156,124],[162,129],[32,143],[18,140],[46,138],[25,138]],
+ curlend:[[18,104],[40,118],[91,119],[122,122],[121,85],[126,77],[32,143],[18,140],[46,138],[25,138]],
+ seated:[[52,22],[52,42],[52,92],[99,104],[99,162],[113,169],[78,72],[98,96],[65,73],[93,92]],
+ seatedrise:[[52,17],[52,37],[52,87],[99,99],[96,153],[112,169],[78,67],[98,91],[65,68],[93,87]],
+ copsetup:[[22,111],[40,122],[83,148],[128,109],[150,109],[158,111],[40,151],[17,169],[64,126],[83,132]],
+ cophold:[[22,66],[40,79],[84,92],[127,106],[150,109],[158,111],[40,130],[17,169],[64,90],[84,93]],
+ hitready:[[76,27],[76,48],[76,92],[76,130],[76,169],[90,169],[50,46],[44,14],[99,37],[87,13]],
+ hitcontact:[[77,18],[77,38],[77,82],[77,121],[77,155],[90,157],[56,64],[44,84],[96,10],[103,-8]],
+ hitfinish:[[82,30],[79,48],[70,91],[85,129],[78,169],[92,169],[60,69],[53,89],[104,71],[103,95]],
+ passready:[[85,37],[78,55],[63,102],[93,130],[78,169],[91,169],[91,79],[119,105],[99,80],[124,102]],
+ passout:[[84,37],[78,55],[65,102],[94,130],[78,169],[91,169],[110,77],[143,81],[109,82],[143,81]],
+ setready:[[77,31],[77,50],[77,98],[93,129],[81,169],[94,169],[59,45],[63,16],[95,45],[92,16]],
+ setrelease:[[77,18],[77,38],[77,83],[77,124],[77,169],[90,169],[63,12],[70,-7],[91,12],[86,-7]],
+ servetoss:[[72,27],[72,47],[72,91],[90,130],[95,169],[110,169],[105,47],[132,38],[54,36],[48,10]],
+ servecontact:[[77,25],[77,44],[77,90],[96,127],[102,169],[116,169],[55,66],[41,84],[103,14],[131,-3]],
+ frontready:[[78,31],[78,51],[78,95],[53,130],[43,169],[58,169],[51,72],[65,93],[106,72],[93,93]],
+ frontmove:[[86,33],[86,52],[90,96],[69,128],[47,169],[61,169],[61,72],[50,92],[114,76],[127,91]]
+};
+const SEQ={pogo:['stand','heel'],jump:['dip','jump','landing'],broad:['dip','broadair','landing'],squat:['squatstand','squatlow','squatstand'],hinge:['hang','hinge','hang'],split:['splitstand','splitlow','splitstand'],calf:['stand','heel'],pallof:['pallof1','pallof2'],press:['presslow','presshigh'],pull:['pullhigh','pulllow'],row:['rowreach','rowpull'],landmine:['landrack','landpress'],rotate:['rotin','rotout'],face:['facestart','faceend'],deadbug:['dead1','dead2'],approach:['stride','dip','jump'],block:['blockready','blockair','landing'],sprint:['stride','sprdrive','stride'],goblet:['goblet','gobletlow','goblet'],hip:['hiplow','hiphigh'],curl:['curlstart','curlend'],bentcalf:['seated','seatedrise'],copenhagen:['copsetup','cophold'],hit:['hitready','hitcontact','hitfinish'],pass:['passready','passout','passout'],set:['setready','setready','setrelease'],serve:['servetoss','servecontact','hitfinish'],defend:['frontready','frontmove','frontready']};
+function sketch(g,i){let seq=SEQ[g.pose]||SEQ.jump;let name=seq[Math.min(i,seq.length-1)],pt=POSES[name];if(g.title==='Two-foot landing'){name=['jump','landing','stand'][i]||'landing';pt=POSES[name]}let lines=[],line=(a,b,c,w)=>`<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`,segment=(a,b,c,w)=>line(pt[a],pt[b],c,w);let bg='<path d="M8 175H165" stroke="#405568" stroke-width="2"/><path d="M8 180H165" stroke="#273747"/>';let gear='';const equip=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#526577" stroke="#9aaaba" stroke-width="1.5"/>`;
+ if(g.pose==='squat')gear+=`<path d="M${pt[1][0]-20} ${pt[1][1]-3}h40" stroke="#efbf88" stroke-width="6"/>`;if(['goblet','hinge','press','row'].includes(g.pose))gear+=`<rect x="${pt[7][0]-5}" y="${pt[7][1]-6}" width="12" height="12" rx="2" fill="#efbf88"/>`;if(g.pose==='split'){gear+=equip(16,130,40,7)+equip(20,137,5,38);bg+=line([pt[2][0],pt[2][1]],[35,147],'#7897a7',8)+line([35,147],[25,130],'#7897a7',8)}if(['press','row'].includes(g.pose))bg+=`<path d="M${pt[1][0]} ${pt[1][1]+6}L${pt[2][0]} ${pt[2][1]+6}" stroke="#617889" stroke-width="13" stroke-linecap="round"/>`+equip(pt[2][0]-6,pt[2][1]+7,9,Math.max(8,169-pt[2][1]));if(g.pose==='pull'){bg+=equip(48,118,60,9)+equip(52,127,8,48)+`<path d="M${pt[7][0]} ${pt[7][1]}H${pt[9][0]}" stroke="#efbf88" stroke-width="4"/>`}if(g.pose==='hip')bg+=equip(8,94,35,9)+equip(10,103,6,72);if(g.pose==='curl')bg+=equip(15,129,111,9)+equip(22,138,7,37);if(g.pose==='bentcalf')bg+=equip(31,100,43,9)+equip(39,109,7,66)+equip(85,168,35,6);if(g.pose==='copenhagen')bg+=equip(121,108,43,8)+equip(150,116,7,59);if(g.pose==='landmine')bg+=line(pt[7],[155,172],'#efbf88',4);if(['pallof','face','rotate'].includes(g.pose))bg+=line(pt[7],[165,pt[7][1]],'#efbf88',2);if(['hit','serve','set','pass'].includes(g.pose)&&i===1)gear+=`<circle cx="${Math.min(157,pt[7][0]+6)}" cy="${Math.max(-8,pt[7][1]-14)}" r="9" fill="none" stroke="#efbf88" stroke-width="2"/>`;if(g.pose==='block')bg+=`<path d="M140 15V175M140 23H166M140 33H166M140 43H166M140 53H166M151 23V53" stroke="#657d92" stroke-width="1.5"/>`;if(g.pose==='defend')bg+=line(pt[2],[116,127],'#6b8798',10)+line([116,127],[124,169],'#6b8798',9);if(g.pose==='sprint'||g.pose==='approach'||g.pose==='broad')bg+=`<path d="M113 181h42m-8-5 8 5-8 5" stroke="#efbf88" fill="none" stroke-width="2"/>`;
+ const far='#688697',near='#a8e3e5';lines.push(segment(1,8,far,9),segment(8,9,far,8),segment(1,2,'#e4edf4',15),segment(2,3,near,12),segment(3,4,near,10),segment(4,5,'#e4edf4',7),segment(1,6,near,9),segment(6,7,near,8));if(!['split','defend','deadbug','copenhagen','sprint','approach'].includes(g.pose)){lines.unshift(line([pt[2][0]-3,pt[2][1]], [pt[3][0]-6,pt[3][1]+2],far,9),line([pt[3][0]-6,pt[3][1]+2],[pt[4][0]-6,pt[4][1]],far,9))}else if(g.pose==='sprint'||g.pose==='approach')lines.unshift(line(pt[2],[45,131],far,10),line([45,131],[18,157],far,9));else if(g.pose==='deadbug')lines.unshift(line(pt[2],[94,103],far,9),line([94,103],[131,101],far,8));else if(g.pose==='copenhagen')lines.unshift(line(pt[2],[106,135],far,9),line([106,135],[110,154],far,8));let head=`<circle cx="${pt[0][0]}" cy="${pt[0][1]}" r="12" fill="#dce7ee" stroke="#879eab" stroke-width="1.5"/>`;let joints=[2,3,4,6].map(k=>`<circle cx="${pt[k][0]}" cy="${pt[k][1]}" r="3" fill="#101b2a" stroke="#e5f9f7" stroke-width="1.4"/>`).join('');return `<svg viewBox="0 -25 170 218" role="img" aria-label="${E(g.title)}: ${E(g.phases[i]||'illustration')}. Schematic movement example, not exact angle prescription.">${bg}${lines.join('')}${head}${joints}${gear}</svg>`}
+let guideId='',guideFilter='All';
+function learn(){if(guideId&&GUIDES[guideId]){let g=GUIDES[guideId];return `<button class="btn ghost toplink" data-backguide="1">‹ All form guides</button><section class="hero"><div class="kicker">${E(g.category)} · technique</div><h1>${E(g.title)}</h1><p class="highlightline">${E(g.cue)}</p><div class="figures" style="grid-template-columns:repeat(${g.phases.length},minmax(0,1fr))">${g.phases.map((phase,i)=>`<figure class="figure">${sketch(g,i)}<figcaption>${E(phase)}</figcaption></figure>`).join('')}</div><div class="helper">Original movement schematics, not photographs or prescribed joint angles. Exact equipment/stance may vary.</div></section><div class="panel"><h2>Step by step</h2>${g.steps.map((s,i)=>`<div class="step"><div class="stepnum">${i+1}</div><div class="steptext">${E(s)}</div></div>`).join('')}</div><div class="panel"><h2>What to look for</h2><p>${E(g.cue)}</p><p class="small">Common error: ${E(g.mistake)}</p><p class="small">${E(g.review)}</p><button class="btn primary full" data-scanexercise="${E(guideId)}">Review my footage</button></div><div class="panel"><h2>Coaching videos & reference images</h2>${g.refs.map(r=>`<a class="ref" href="${E(r.url)}" target="_blank" rel="noopener noreferrer"><span class="play">${r.kind.toLowerCase().includes('video')?'▶':'↗'}</span><span><strong>${E(r.label)}</strong><small>${E(r.kind)}</small></span></a>`).join('')}<div class="helper">Links open original sources. Titles, descriptions and relevant text were checked; playback and all individual frames were not. A library link requires choosing the named movement. Use the app's workload, not source volume examples.</div></div>`}
+ const groups=['All','Jump & speed','Strength','Core','Volleyball'];return `<section class="hero"><div class="kicker">Technique library</div><h1>Learn the movement.</h1><p class="muted">31 step-by-step guides, original movement diagrams and curated coaching video, photo and technique links for workouts and tryouts.</p></section><label class="label" for="guideFilter">Category</label><select id="guideFilter" class="guidefilter">${groups.map(x=>`<option ${guideFilter===x?'selected':''}>${E(x)}</option>`).join('')}</select><div class="formgrid">${Object.entries(GUIDES).filter(([k,g])=>guideFilter==='All'||g.category===guideFilter).map(([k,g])=>`<button class="formtile" data-guide="${E(k)}">${sketch(g,g.phases.length>1?1:0)}<div class="skilltag">${E(g.category)}</div><strong>${E(g.title)}</strong><span class="small">${g.steps.length} steps · references</span></button>`).join('')}</div><div class="footer">Use skills practice with your coach as part of the week's volleyball workload—not an extra mandatory session.</div>`}
+// Private footage review: real model integration + fully offline manual three-point geometry.
+let scanExercise='squat',mediaURL='',mediaKind='',manual=false,manualPts=[],frameReady=false,landmarker=null,loadingModel=null,scanEpoch=0,scanBusy=false,scanResult=null,frameSnapshot=null;
+const connections=[[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28],[27,29],[29,31],[28,30],[30,32]];
+function scanPage(){return `<section class="hero"><div class="kicker">Form lab · beta</div><h1>Review your technique.</h1><p class="muted">Use a clear, full-body clip or photo, then freeze and inspect a frame. Automatic pose estimates are a coaching aid, not a safety verdict or a diagnosis.</p></section><div class="panel"><label class="label" for="scanExercise">Movement</label><select id="scanExercise">${Object.entries(GUIDES).map(([k,g])=>`<option value="${E(k)}" ${k===scanExercise?'selected':''}>${E(g.title)}</option>`).join('')}</select><p id="scanCue" class="small">${E(GUIDES[scanExercise].review)}</p><div class="notice">Have a coach or teammate record you with permission. Use a stable camera, clear background, good light and the full relevant body in frame. Avoid filming others or private areas. Do not handle a phone during a lift or jump.</div><label class="label" for="mediaFile">Choose a clip or image from Photos / Files</label><input id="mediaFile" type="file" accept="video/*,image/*"><div class="scanpreview"><video id="scanVideo" class="scanview" playsinline controls preload="metadata" hidden></video><img id="scanImage" alt="Selected technique image" class="scanview" hidden><canvas id="scanCanvas" class="scanview" hidden aria-label="Selected frame for pose or manual angle review"></canvas></div><div id="scanControls" hidden><div class="scancontrols"><button id="framePrev" class="btn ghost" data-scanact="prev" disabled>−0.1 sec</button><button id="frameNext" class="btn ghost" data-scanact="next" disabled>+0.1 sec</button><button class="btn" data-scanact="freeze">Freeze current frame</button><button id="scanAuto" class="btn primary" data-scanact="auto">Auto pose scan</button><button class="btn ghost" data-scanact="manual">Manual 3-point angle</button><button class="btn ghost" data-scanact="clear">Clear footage</button></div></div><p class="small" role="status" id="scanStatus">Choose a video or image to begin. No media is uploaded by VERT.</p><div id="scanResult" aria-live="polite"></div></div><div class="panel"><h2>Compare with the technique</h2><p class="small">${E(GUIDES[scanExercise].cue)} · ${E(GUIDES[scanExercise].mistake)}</p><button class="btn ghost full" data-guide="${E(scanExercise)}">Open this movement’s form guide</button></div><div class="panel"><h2>What the scan can and cannot tell you</h2><p class="small">Auto scan downloads the MediaPipe model and browser code on first use. No recording is stored or uploaded by this app. Select a well-lit single-person frame; sideways filming is best for sagittal knee and hip angles. Only visible 2D estimates are shown. A camera angle, baggy clothing, movement blur and occlusion can distort the result. There is no universal correct angle, and this does not measure force, injury risk, speed, jump height, ball contact or spinal loading. Review with your coach.</p><a class="ref" href="https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/web_js" target="_blank" rel="noopener noreferrer">MediaPipe pose tracking documentation ↗</a></div>`}
+function scannerStatus(s){const n=$('scanStatus');if(n)n.textContent=s}
+function releaseMedia(){scanEpoch++;if(mediaURL)URL.revokeObjectURL(mediaURL);mediaURL='';mediaKind='';manual=false;manualPts=[];frameReady=false;frameSnapshot=null;scanResult=null;scanBusy=false;let v=$('scanVideo');if(v){v.pause();v.removeAttribute('src');v.load()};let im=$('scanImage');if(im)im.removeAttribute('src')}
+function resetFrame(){manual=false;manualPts=[];scanResult=null;frameReady=false;frameSnapshot=null;const c=$('scanCanvas');if(c)c.hidden=true;const out=$('scanResult');if(out)out.innerHTML=''}
+function chooseMedia(file){if(!file)return;releaseMedia();resetFrame();if(!/^(image|video)\//.test(file.type)){scannerStatus('Choose a supported image or video file.');return}if(file.size>150*1024*1024){scannerStatus('Choose a shorter clip (under 150 MB).');return}mediaKind=file.type.startsWith('video')?'video':'image';mediaURL=URL.createObjectURL(file);const v=$('scanVideo'),im=$('scanImage');v.hidden=mediaKind!=='video';im.hidden=mediaKind!=='image';$('scanControls').hidden=false;$('framePrev').disabled=mediaKind!=='video';$('frameNext').disabled=mediaKind!=='video';let el=mediaKind==='video'?v:im;el.onerror=()=>scannerStatus('Could not decode this file. Try a short H.264 MP4 or JPEG/PNG.');el.src=mediaURL;if(mediaKind==='video')el.onseeked=()=>{if(!scanBusy){resetFrame();scannerStatus('Choose a paused frame, then freeze or scan.')}};scannerStatus(mediaKind==='video'?'Play or scrub to a useful position, pause, then freeze or scan.':'Image selected. Freeze or scan when loaded.')}
+function sourceEl(){return mediaKind==='video'?$('scanVideo'):mediaKind==='image'?$('scanImage'):null}
+function freeze(){const el=sourceEl(),c=$('scanCanvas');if(!el||!c)throw Error('Choose footage first.');if(mediaKind==='video')el.pause();let w=mediaKind==='video'?el.videoWidth:el.naturalWidth,h=mediaKind==='video'?el.videoHeight:el.naturalHeight;if(!w||!h)throw Error('Footage is still loading.');const scale=Math.min(1,900/Math.max(w,h));c.width=Math.round(w*scale);c.height=Math.round(h*scale);c.getContext('2d').drawImage(el,0,0,c.width,c.height);frameSnapshot=document.createElement('canvas');frameSnapshot.width=c.width;frameSnapshot.height=c.height;frameSnapshot.getContext('2d').drawImage(c,0,0);c.hidden=false;frameReady=true;manualPts=[];return c}
+function drawFrame(){if(!frameReady)return null;const c=$('scanCanvas');if(!c||!frameSnapshot)return null;let ctx=c.getContext('2d');ctx.drawImage(frameSnapshot,0,0,c.width,c.height);return ctx}
+function pointAngle(a,b,c){const u=[a[0]-b[0],a[1]-b[1]],v=[c[0]-b[0],c[1]-b[1]],den=Math.hypot(...u)*Math.hypot(...v);return den<1e-7?null:Math.acos(Math.max(-1,Math.min(1,(u[0]*v[0]+u[1]*v[1])/den)))*180/Math.PI}
+function poseMetrics(pts,w,h){let metrics=[];const ok=i=>pts[i]&&Number.isFinite(pts[i].x)&&Number.isFinite(pts[i].y)&&(pts[i].visibility??0)>=.65&&pts[i].x>=0&&pts[i].x<=1&&pts[i].y>=0&&pts[i].y<=1;let triplets=[['Left knee',23,25,27],['Right knee',24,26,28],['Left hip',11,23,25],['Right hip',12,24,26],['Left elbow',11,13,15],['Right elbow',12,14,16]];for(const [label,a,b,c] of triplets){if([a,b,c].every(ok)){let angle=pointAngle([pts[a].x*w,pts[a].y*h],[pts[b].x*w,pts[b].y*h],[pts[c].x*w,pts[c].y*h]);if(angle!==null)metrics.push({label,value:Math.round(angle)})}}return {metrics,ok}}
+function renderPose(result){const c=$('scanCanvas'),ctx=drawFrame();if(!ctx)return;const pts=result?.landmarks?.[0];if(!pts?.length){scannerStatus('No reliable single-person pose was detected. Try a clearer frame or use manual angle review.');$('scanResult').innerHTML='';return}const {metrics,ok}=poseMetrics(pts,c.width,c.height);ctx.lineWidth=Math.max(2,c.width/300);ctx.strokeStyle='#b3ffdd';ctx.fillStyle='#fff6ce';for(const [a,b] of connections){if(!ok(a)||!ok(b))continue;ctx.beginPath();ctx.moveTo(pts[a].x*c.width,pts[a].y*c.height);ctx.lineTo(pts[b].x*c.width,pts[b].y*c.height);ctx.stroke()}for(let i=11;i<33;i++)if(ok(i)){ctx.beginPath();ctx.arc(pts[i].x*c.width,pts[i].y*c.height,Math.max(3,c.width/180),0,Math.PI*2);ctx.fill()}scannerStatus(metrics.length?'Visible joint estimates shown. Compare with the guide; these are not a pass/fail assessment.':'Too few reliable joints for angle estimates. Try another view.');$('scanResult').innerHTML=metrics.length?`<div class="grid2">${metrics.map(m=>`<div class="metricbox"><div class="small">${E(m.label)}</div><div class="metric" style="font-size:24px">~${m.value}°</div></div>`).join('')}</div><p class="small">Approximate interior 2D joint angles; straight limb ≈180°. Compare equivalent phases from the same camera. The model cannot certify technique.</p><p class="readout small"><strong>Review:</strong> ${E(GUIDES[scanExercise].review)}</p>`:''}
+async function loadPose(){if(landmarker)return landmarker;if(loadingModel)return loadingModel;loadingModel=(async()=>{let lib=await import('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.21/vision_bundle.mjs');let fs=await lib.FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.21/wasm');const model='https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task';return await lib.PoseLandmarker.createFromOptions(fs,{baseOptions:{modelAssetPath:model,delegate:'CPU'},runningMode:'IMAGE',numPoses:1,minPoseDetectionConfidence:.6,minPosePresenceConfidence:.6})})();try{landmarker=await loadingModel;return landmarker}finally{loadingModel=null}}
+async function autoScan(){if(scanBusy)return;let token=scanEpoch;manual=false;try{freeze();scanBusy=true;const b=$('scanAuto');if(b)b.disabled=true;scannerStatus('Loading pose model / analyzing frame… First use needs internet.');const lm=await loadPose();if(token!==scanEpoch||tab!=='scan')return;await new Promise(r=>requestAnimationFrame(r));if(token!==scanEpoch||tab!=='scan')return;let c=$('scanCanvas');const result=lm.detect(c);if(token!==scanEpoch)return;renderPose(result)}catch(err){if(token===scanEpoch){scannerStatus('Automatic scan unavailable: model or browser could not load. Try again on an internet-connected HTTPS copy, or use manual 3-point review.');console.warn('Pose scan:',err)}}finally{if(token===scanEpoch){scanBusy=false;if($('scanAuto'))$('scanAuto').disabled=false}}}
+function manualStart(){try{freeze();manual=true;scannerStatus('Tap the first endpoint, the joint, then the second endpoint (e.g. hip → knee → ankle).');$('scanResult').innerHTML=''}catch(e){scannerStatus(e.message)}}
+function drawManual(){const c=$('scanCanvas'),ctx=drawFrame();if(!ctx||!c)return;ctx.fillStyle='#fff2bf';ctx.strokeStyle='#a8e3e5';ctx.lineWidth=Math.max(2,c.width/220);ctx.beginPath();manualPts.forEach((p,i)=>{if(i)ctx.lineTo(...p);else ctx.moveTo(...p)});ctx.stroke();for(let i=0;i<manualPts.length;i++){const p=manualPts[i];ctx.beginPath();ctx.arc(...p,Math.max(4,c.width/120),0,Math.PI*2);ctx.fill();ctx.font=`${Math.max(13,c.width/30)}px sans-serif`;ctx.fillText(String(i+1),p[0]+7,p[1]-7)}if(manualPts.length===3){let a=pointAngle(...manualPts);$('scanResult').innerHTML=a===null?'<p class="small">Points overlap; choose distinct points.</p>':`<div class="metricbox"><div class="small">Manually marked interior angle</div><div class="metric">~${Math.round(a)}°</div><p class="small">Tap again to clear and mark another angle. This is 2D geometry, not a safety score.</p></div>`;scannerStatus('Three points marked. Tap again to start a new measurement.')}else scannerStatus(`Point ${manualPts.length}/3 placed. ${manualPts.length===1?'Tap the joint.':'Tap the second endpoint.'}`)}
+document.addEventListener('change',e=>{let t=e.target;if(t.id==='guideFilter'){guideFilter=t.value;render()}if(t.id==='scanExercise'){scanExercise=t.value;if(mediaURL){releaseMedia()}render()}if(t.id==='mediaFile')chooseMedia(t.files?.[0])});
+document.addEventListener('click',e=>{if(e.target.id==='scanCanvas'&&manual&&frameReady){const c=e.target,r=c.getBoundingClientRect();if(manualPts.length===3)manualPts=[];manualPts.push([(e.clientX-r.left)/r.width*c.width,(e.clientY-r.top)/r.height*c.height]);drawManual();return}const b=e.target.closest('[data-scanact]');if(!b||tab!=='scan')return;const act=b.dataset.scanact;if(act==='clear'){releaseMedia();render();return}if(scanBusy)return;try{if(act==='freeze'){freeze();manual=false;scannerStatus('Frame frozen. Choose auto pose scan or mark three points.');$('scanResult').innerHTML=''}else if(act==='auto')autoScan();else if(act==='manual')manualStart();else if(['prev','next'].includes(act)){let v=$('scanVideo');if(mediaKind!=='video'||!Number.isFinite(v.duration))return;v.pause();resetFrame();v.currentTime=Math.max(0,Math.min(v.duration,v.currentTime+(act==='next'?.1:-.1)));scannerStatus('Frame moved. Freeze or scan again.')}}catch(err){scannerStatus(err.message)}});
+// Small test seam for angle math, not a fake model result.
+window.__vertAngleTest=pointAngle;
+
+render();if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+</script></body></html>
