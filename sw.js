@@ -1,8 +1,8 @@
 'use strict';
-const CACHE='vert-program-v81';
+const CACHE='vert-program-v9';
 const ROOT=new URL('./',self.location.href);
 const INDEX=new URL('index.html',ROOT).href;
-const GUIDE=new URL('guides-v8.js',ROOT).href;
+const GUIDE=new URL('guides-v9.js',ROOT).href;
 const OPTIONAL=['manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
